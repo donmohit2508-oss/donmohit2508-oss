@@ -7,7 +7,7 @@
 
 - 🔭 I’m currently working on **E-ccomerce website**
 
-- 🌱 I’m currently learning **next.js and type.js**
+- 🌱 I’m currently learning **Java**
 
 - 👯 I’m looking to collaborate on **Frontend projects**
 
